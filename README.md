@@ -1,38 +1,30 @@
-<div align="center">
+<p align="center">
+  <a href="https://ezequielcruz4.github.io/"><img src="./assets/prisma-banner.svg" alt="Ezequiel Cruz — Desenvolvimento de software, dados e automação" width="100%"></a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0D1117,55:0F5132,100:00A86B&text=Ezequiel%20Cruz&fontColor=FFFFFF&fontSize=42&fontAlignY=35&desc=Software%20Development%20%E2%80%A2%20Systems%20Analysis%20%E2%80%A2%20TPM&descAlignY=56&animation=fadeIn" />
-
-<a href="https://ezequielcruz4.github.io/">
-  <img src="https://img.shields.io/badge/PORTF%C3%93LIO-00A86B?style=for-the-badge&logo=githubpages&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/ezequiel-cruz-82562134a/">
-  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="mailto:ezequielfcruzsousa@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-2EA44F?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=2EA44F&center=true&vCenter=true&width=760&lines=An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Back-end+%E2%80%A2+Mobile+%E2%80%A2+Interfaces+%E2%80%A2+Produtos+Digitais;Transformando+problemas+em+solu%C3%A7%C3%B5es+simples+e+%C3%BAteis" />
-
-</div>
-
----
+<p align="center">
+  <a href="https://ezequielcruz4.github.io/"><b>Portfólio</b></a> ·
+  <a href="https://www.linkedin.com/in/ezequielcruz4/"><b>LinkedIn</b></a> ·
+  <a href="mailto:ezequielfcruzsousa@gmail.com"><b>Contato</b></a>
+</p>
 
 ## Sobre mim
 
-Sou **Ezequiel Cruz**, estudante de **Análise e Desenvolvimento de Sistemas** e **Jovem Aprendiz de TPM na Heineken**.
+Sou **Ezequiel Cruz**, estudante de Análise e Desenvolvimento de Sistemas na UNIFACEMA e jovem aprendiz de TPM na Heineken. Meu interesse está no desenvolvimento de software, análise de dados, automação e melhoria contínua: entender problemas reais e transformar o aprendizado em soluções úteis.
 
-Gosto de construir software com foco em **organização, experiência do usuário e resolução de problemas reais**. Minha formação vem combinando desenvolvimento de aplicações, análise de sistemas, trabalho em equipe e melhoria contínua.
+**C# / .NET** · **JavaScript / TypeScript** · **SQL** · **Power BI / Power Automate**
 
-Hoje meus principais interesses estão em **back-end**, **desenvolvimento mobile**, **interfaces**, **bancos de dados** e na construção de produtos digitais que sejam úteis de verdade.
+## Projetos selecionados
 
-```txt
-📍 Caxias - MA, Brasil
-🎓 Análise e Desenvolvimento de Sistemas
-🏭 TPM @ Heineken
-💻 Desenvolvimento de Software & Análise de Sistemas
-🚀 Sempre construindo, testando e melhorando
+<p>
+  <a href="https://ezequielcruz4.github.io/#projetos"><img width="49%" src="./assets/cruix.svg" alt="Cruix — planejamento financeiro pessoal, em desenvolvimento; conhecer no portfólio"></a>
+  <a href="https://github.com/isacGhilardi/Social-Anxiety"><img width="49%" src="./assets/calme.svg" alt="Calme — aplicativo em equipe em .NET MAUI; abrir projeto"></a>
+  <a href="https://ezequielcruz4.github.io/#projetos"><img width="49%" src="./assets/salmus.svg" alt="Salmus — plataforma acadêmica em equipe; conhecer no portfólio"></a>
+  <a href="https://github.com/EzequielCruz4/PokedexMAUI"><img width="49%" src="./assets/pokedex.svg" alt="Pokédex — aplicativo acadêmico com SQLite; abrir repositório"></a>
+</p>
+
+## Em constante evolução
+
+No portfólio, apresento o contexto, as tecnologias e minha contribuição em cada projeto, incluindo experiências com dados e automação. Projetos colaborativos são trabalhos de equipe; código e informações privadas permanecem protegidos.
+
+[Conheça minha trajetória e atividade no GitHub](https://ezequielcruz4.github.io/#atividade).
