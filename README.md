@@ -20,7 +20,6 @@ Sou **Ezequiel Cruz**, estudante de Análise e Desenvolvimento de Sistemas na UN
   <a href="https://ezequielcruz4.github.io/#projetos"><img width="49%" src="./assets/cruix.svg" alt="Cruix — planejamento financeiro pessoal, em desenvolvimento; conhecer no portfólio"></a>
   <a href="https://github.com/isacGhilardi/Social-Anxiety"><img width="49%" src="./assets/calme.svg" alt="Calme — aplicativo em equipe em .NET MAUI; abrir projeto"></a>
   <a href="https://ezequielcruz4.github.io/#projetos"><img width="49%" src="./assets/salmus.svg" alt="Salmus — plataforma acadêmica em equipe; conhecer no portfólio"></a>
-  <a href="https://github.com/EzequielCruz4/PokedexMAUI"><img width="49%" src="./assets/pokedex.svg" alt="Pokédex — aplicativo acadêmico com SQLite; abrir repositório"></a>
 </p>
 
 ## Em constante evolução
